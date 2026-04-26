@@ -1,0 +1,52 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries 
+*.so
+*.dylib
+*.dll
+*.pyd
+
+# Executables
+*.exe
+*.out
+*.app
+csv_to_bin
+
+# CMake & Build Directories
+build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Python Virtual Environments & Cache
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data Files (Crucial: Do not push massive CSVs or BINs)
+data/
+*.csv
+*.bin
+
+# Output Data / Charts
+equity_curve.png
+
+# IDE Configuration Files
+.vscode/
+.idea/
+*.swp
